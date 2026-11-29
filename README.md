@@ -140,7 +140,7 @@ Reference:
 
 * [System Design for Big Data-tinyurl](http://n00tc0d3r.blogspot.com/)
 * [URL Shortener API](https://developers.google.com/url-shortener/?csw=1)
-* [Design a URL Shortener (SystemCraft)](https://systemcraft.in/hld/URLShortner/)
+* [Design a URL Shortener (SystemCraft)](https://systemcraft.in/hld/URLShortner/?ref=PL-OPES)
 
 **Design a garbage collection system**
 
